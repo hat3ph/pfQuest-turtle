@@ -100,6 +100,9 @@ do -- units/npcs
   --Update Kegdesh Foulmantle location (https://octowow.st/db/?npc=60906)
   pfDB["units"]["data-turtle"][60906]["coords"] = { { 87.8, 28.5, 3, 300 } }
 
+  -- Update Nora Steamsight's coordination in Fray Island
+  pfDB["units"]["data-turtle"][62034]["coords"] = { { 68.7, 49.2, 17, 120 } }
+
   -- Replace the obsolete Renegade Air Elemental cluster with the current
   -- player-surveyed Windtorn Crest pass spawns.
   pfDB["units"]["data-turtle"][62194]["coords"] = {
