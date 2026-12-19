@@ -352,6 +352,10 @@ do -- quests
 
   -- Disable quest Replacement Phial (https://octowow.st/db/?quest=3375) after done Restoring the Necklace (https://octowow.st/db/?quest=2361)
   --pfDB["quests"]["data-turtle"][2361]["close"] = { 3375 }
+
+  -- Close off quest Get the Gnomes Drunk/Get the Goblins Drunk if you already done either of the quest
+  pfDB["quests"]["data-turtle"][1120]["close"] = { 1121 }
+  pfDB["quests"]["data-turtle"][1121]["close"] = { 1120 }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
